@@ -3,31 +3,60 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Magnus Detailing — Car Coating, Paint Correction &amp; Detailing in Kota Damansara</title>
-<meta name="description" content="Nano coating, diamond coating, paint correction, polish &amp; wax, cushion wash and premium car wash in Kota Damansara, Petaling Jaya. Rated 5.0 on Google. Open daily 9:30am–7:30pm.">
+<title>Magnus Detailing &amp; Magnus Plus | Car Detailing, Coating, Tint &amp; Soundproofing in Kota Damansara</title>
+<meta name="description" content="Car detailing, nano &amp; diamond coating, window tint and soundproofing at Magnus Detailing and Magnus Plus Auto Detailing, Kota Damansara, Petaling Jaya. Paint correction, polish &amp; wax and premium car wash. Open daily 9:30am–7:30pm. WhatsApp 016-345 9069.">
 <meta name="theme-color" content="#000000">
-<meta property="og:title" content="Magnus Detailing — Coating &amp; Car Wash, Kota Damansara">
-<meta property="og:description" content="Showroom shine, built to last. Nano &amp; diamond coating, paint correction and premium detailing.">
+
+<!-- Icons -->
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="images/icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+<!-- Link preview (WhatsApp, Facebook, XHS, X).
+     TODO when the domain is live: replace https://YOUR-DOMAIN with it in og:url, og:image and twitter:image.
+     Facebook and WhatsApp only show the preview image from a full https:// address. -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Magnus Detailing">
+<meta property="og:locale" content="en_MY">
+<meta property="og:url" content="https://YOUR-DOMAIN/">
+<meta property="og:title" content="Magnus Detailing &amp; Magnus Plus | Detailing, Coating, Tint &amp; Soundproof">
+<meta property="og:description" content="Showroom shine, built to last. Car detailing, nano &amp; diamond coating, window tint and soundproofing in Kota Damansara. Book on WhatsApp.">
+<meta property="og:image" content="https://YOUR-DOMAIN/images/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Magnus Detailing: Detailing, Coating, Tint, Soundproof. Kota Damansara.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://YOUR-DOMAIN/images/og-image.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Saira:ital,wght@0,500;0,700;1,600;1,800;1,900&display=swap" rel="stylesheet">
 
 <!-- Structured data so Google shows hours, rating area & address -->
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"AutoWash","name":"Magnus Detailing Coating and Car Wash",
+[{"@context":"https://schema.org","@type":"AutoWash","name":"Magnus Detailing Coating and Car Wash",
 "address":{"@type":"PostalAddress","streetAddress":"B8-1-3, Jalan Teknologi PJU 2/1A, Sek 2","addressLocality":"Kota Damansara, Petaling Jaya","postalCode":"47810","addressRegion":"Selangor","addressCountry":"MY"},
 "geo":{"@type":"GeoCoordinates","latitude":3.1500109,"longitude":101.5744379},
 "telephone":"+60163459069","email":"magnusdetailing2022@gmail.com",
-"openingHours":"Mo-Su 09:30-19:30"}
+"openingHours":"Mo-Su 09:30-19:30",
+"sameAs":["https://www.instagram.com/detailingmagnus/","https://www.facebook.com/share/1CWSiEFN4m/","https://xhslink.com/m/5u3iq9hkL7T"]},
+{"@context":"https://schema.org","@type":"AutoRepair","name":"Magnus Plus Auto Detailing Sdn Bhd",
+"address":{"@type":"PostalAddress","streetAddress":"B5-1-1, Jalan Teknologi PJU 2/1A, Sek 2","addressLocality":"Kota Damansara, Petaling Jaya","postalCode":"47810","addressRegion":"Selangor","addressCountry":"MY"},
+"geo":{"@type":"GeoCoordinates","latitude":3.1500994,"longitude":101.5751069},
+"hasMap":"https://maps.app.goo.gl/2qJQJkSNzefTg9S56",
+"telephone":"+60149010061","openingHours":"Mo-Su 09:30-19:30"}]
 </script>
 
 <style>
 :root{
-  --black:#000; --ink:#07070A; --panel:#0E0E12; --panel-2:#141419;
+  --black:#000; --ink:#08090C; --panel:#111317; --panel-2:#1A1D23;
   --line:rgba(255,255,255,.09); --line-2:rgba(255,255,255,.16);
   --text:#F2F2F4; --muted:#A9AAB3; --chrome:#D6D8DE;
-  --red:#C8141C; --red-hot:#FF2A33; --red-deep:#7A0A0F;
+  --blue:#1A5FE0; --blue-hot:#3B8CFF; --blue-deep:#0A2E73;
+  --grey:#2A2D35; --grey-2:#3A3E48;
   --wa:#25D366;
+  /* the supplied logo is red: tint it blue to match the theme. Set to "none" to show the original colours. */
+  --logo-filter:hue-rotate(220deg) saturate(1.15) brightness(1.15);
   --display:'Saira','Inter',sans-serif; --body:'Inter',system-ui,sans-serif;
   --ease:cubic-bezier(.2,.8,.2,1);
 }
@@ -36,13 +65,13 @@ html{scroll-behavior:smooth;scroll-padding-top:84px}
 body{margin:0;background:var(--black);color:var(--text);font-family:var(--body);font-size:16px;line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased}
 img{display:block;max-width:100%}
 a{color:inherit}
-:focus-visible{outline:2px solid var(--red-hot);outline-offset:3px;border-radius:6px}
+:focus-visible{outline:2px solid var(--blue-hot);outline-offset:3px;border-radius:6px}
 h1,h2,h3{font-family:var(--display);font-style:italic;font-weight:900;letter-spacing:-.01em;margin:0;text-transform:uppercase;line-height:.95}
 p{margin:0}
 .wrap{max-width:1200px;margin:0 auto;padding:0 24px}
 .section{padding:110px 0}
-.kicker{display:inline-flex;align-items:center;gap:10px;font:italic 700 14px var(--display);letter-spacing:.18em;text-transform:uppercase;color:var(--red-hot)}
-.kicker::before{content:"";width:34px;height:3px;background:linear-gradient(90deg,var(--red-hot),transparent);transform:skewX(-30deg)}
+.kicker{display:inline-flex;align-items:center;gap:10px;font:italic 700 14px var(--display);letter-spacing:.18em;text-transform:uppercase;color:var(--blue-hot)}
+.kicker::before{content:"";width:34px;height:3px;background:linear-gradient(90deg,var(--blue-hot),transparent);transform:skewX(-30deg)}
 .h2{margin-top:14px;font-size:clamp(38px,5vw,68px)}
 .h2 .chrome{background:linear-gradient(180deg,#fff 0%,#C9CBD2 45%,#6E7079 52%,#E9EAEE 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
 .lead{margin-top:16px;color:var(--muted);font-size:17px;max-width:620px}
@@ -51,22 +80,16 @@ p{margin:0}
 /* buttons */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 26px;border:0;cursor:pointer;text-decoration:none;font:italic 800 16px var(--display);letter-spacing:.06em;text-transform:uppercase;clip-path:polygon(12px 0,100% 0,calc(100% - 12px) 100%,0 100%);transition:transform .2s,filter .2s,background .2s}
 .btn:hover{transform:translateY(-2px);filter:brightness(1.12)}
-.btn-red{background:linear-gradient(135deg,var(--red-hot),var(--red));color:#fff;box-shadow:0 10px 40px -10px rgba(255,42,51,.7)}
+.btn-blue{background:linear-gradient(135deg,var(--blue-hot),var(--blue));color:#fff;box-shadow:0 10px 40px -10px rgba(59,140,255,.7)}
 .btn-ghost{background:rgba(255,255,255,.06);color:var(--text);box-shadow:inset 0 0 0 1px var(--line-2)}
 .btn-wa{background:var(--wa);color:#04210F}
 .btn svg{flex:none}
 
-/* concept ribbon */
-.ribbon{position:relative;z-index:60;background:#15161B;border-bottom:1px solid var(--line);font-size:13px;color:var(--muted)}
-.ribbon .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:40px}
-.ribbon b{color:var(--text);font-weight:600}
-.ribbon button{background:none;border:0;color:var(--muted);cursor:pointer;width:36px;height:36px;font-size:20px;line-height:1}
-.ribbon button:hover{color:#fff}
 
 /* nav */
 .nav{position:sticky;top:0;z-index:50;background:rgba(0,0,0,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
 .nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px}
-.nav-logo img{height:46px;width:auto}
+.nav-logo img{height:46px;width:auto;filter:var(--logo-filter)}
 .nav-links{display:flex;gap:30px;font:italic 700 15px var(--display);letter-spacing:.08em;text-transform:uppercase}
 .nav-links a{text-decoration:none;color:var(--muted);transition:color .2s}
 .nav-links a:hover{color:#fff}
@@ -79,39 +102,39 @@ p{margin:0}
 }
 
 /* ============ HERO ============ */
-.hero{position:relative;min-height:calc(100vh - 112px);min-height:calc(100svh - 112px);display:flex;align-items:center;overflow:hidden;padding:60px 0 120px;isolation:isolate}
-.hero-glow{position:absolute;inset:-20% -10% auto;height:120%;background:radial-gradient(ellipse 60% 45% at 50% 38%,rgba(200,20,28,.38),transparent 70%);z-index:-3}
+.hero{position:relative;min-height:calc(100vh - 72px);min-height:calc(100svh - 72px);display:flex;align-items:center;overflow:hidden;padding:60px 0 120px;isolation:isolate}
+.hero-glow{position:absolute;inset:-20% -10% auto;height:120%;background:radial-gradient(ellipse 60% 45% at 50% 38%,rgba(26,95,224,.38),transparent 70%);z-index:-3}
 .floor{position:absolute;left:-50%;right:-50%;bottom:-10%;height:55%;z-index:-2;transform:perspective(600px) rotateX(62deg);transform-origin:50% 100%;
-  background-image:linear-gradient(rgba(255,42,51,.35) 1px,transparent 1px),linear-gradient(90deg,rgba(255,42,51,.35) 1px,transparent 1px);background-size:70px 70px;
+  background-image:linear-gradient(rgba(59,140,255,.35) 1px,transparent 1px),linear-gradient(90deg,rgba(59,140,255,.35) 1px,transparent 1px);background-size:70px 70px;
   -webkit-mask-image:linear-gradient(to top,#000 10%,transparent 85%);mask-image:linear-gradient(to top,#000 10%,transparent 85%);animation:floor 2.4s linear infinite}
 @keyframes floor{to{background-position:0 70px}}
 .streaks{position:absolute;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
-.streak{position:absolute;height:2px;border-radius:2px;background:linear-gradient(90deg,transparent,var(--red-hot),#fff);opacity:.0;animation:streak linear infinite}
+.streak{position:absolute;height:2px;border-radius:2px;background:linear-gradient(90deg,transparent,var(--blue-hot),#fff);opacity:.0;animation:streak linear infinite}
 @keyframes streak{0%{transform:translateX(110vw) scaleX(.4);opacity:0}10%{opacity:.85}100%{transform:translateX(-40vw) scaleX(1);opacity:0}}
 .spot{position:absolute;width:520px;height:520px;border-radius:50%;left:0;top:0;pointer-events:none;z-index:-1;background:radial-gradient(circle,rgba(255,255,255,.10),transparent 60%);opacity:0;transition:opacity .4s}
 .hero-inner{position:relative;text-align:center;display:flex;flex-direction:column;align-items:center}
 .badge{display:inline-flex;align-items:center;gap:10px;padding:8px 16px;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid var(--line-2);font-size:14px;color:var(--chrome);animation:rise .8s var(--ease) both}
 .stars{color:#FFC83D;letter-spacing:2px}
 .logo-stage{position:relative;margin-top:28px;width:min(640px,92vw);animation:rise 1s .1s var(--ease) both;transform-style:preserve-3d;transition:transform .25s ease-out}
-.logo-stage img{width:100%;height:auto;filter:drop-shadow(0 20px 60px rgba(200,20,28,.45))}
+.logo-stage img{width:100%;height:auto;filter:var(--logo-filter) drop-shadow(0 20px 60px rgba(26,95,224,.45))}
 .shine{position:absolute;inset:0;pointer-events:none;mix-blend-mode:screen;
   -webkit-mask:var(--logo) center/100% 100% no-repeat;mask:var(--logo) center/100% 100% no-repeat;
   background:linear-gradient(105deg,transparent 35%,rgba(255,255,255,.85) 48%,transparent 60%);background-size:250% 100%;animation:shine 4.5s ease-in-out infinite}
 @keyframes shine{0%,30%{background-position:120% 0}70%,100%{background-position:-60% 0}}
 .hero h1{margin-top:18px;font-size:clamp(40px,7vw,96px);animation:rise 1s .2s var(--ease) both}
-.hero h1 span{color:var(--red-hot)}
+.hero h1 span{color:var(--blue-hot)}
 .hero .lead{margin:18px auto 0;text-align:center;font-size:18px;animation:rise 1s .3s var(--ease) both}
 .hero-ctas{margin-top:34px;display:flex;flex-wrap:wrap;gap:14px;justify-content:center;animation:rise 1s .4s var(--ease) both}
 .hero-facts{margin-top:40px;display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:center;color:var(--muted);font-size:14px;animation:rise 1s .5s var(--ease) both}
 .hero-facts span{display:inline-flex;align-items:center;gap:8px}
-.hero-facts svg{color:var(--red-hot)}
+.hero-facts svg{color:var(--blue-hot)}
 .scroll-cue{position:absolute;left:50%;bottom:26px;transform:translateX(-50%);width:26px;height:42px;border:2px solid var(--line-2);border-radius:14px}
-.scroll-cue::after{content:"";position:absolute;left:50%;top:8px;width:4px;height:8px;margin-left:-2px;border-radius:2px;background:var(--red-hot);animation:cue 1.6s infinite}
+.scroll-cue::after{content:"";position:absolute;left:50%;top:8px;width:4px;height:8px;margin-left:-2px;border-radius:2px;background:var(--blue-hot);animation:cue 1.6s infinite}
 @keyframes cue{0%{transform:translateY(0);opacity:1}100%{transform:translateY(14px);opacity:0}}
 @keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
 
 /* ============ MARQUEE ============ */
-.marquee{overflow:hidden;background:var(--red);transform:skewY(-2deg);margin:-30px 0 0;position:relative;z-index:2;box-shadow:0 20px 60px -20px rgba(200,20,28,.6)}
+.marquee{overflow:hidden;background:var(--blue);transform:skewY(-2deg);margin:-30px 0 0;position:relative;z-index:2;box-shadow:0 20px 60px -20px rgba(26,95,224,.6)}
 .marquee-track{display:flex;width:max-content;animation:mq 30s linear infinite;padding:16px 0}
 .marquee span{font:italic 900 28px var(--display);text-transform:uppercase;letter-spacing:.04em;color:#fff;white-space:nowrap;padding-right:34px;display:inline-flex;align-items:center;gap:34px}
 .marquee span::after{content:"";width:12px;height:12px;background:#000;transform:skewX(-20deg)}
@@ -120,22 +143,22 @@ p{margin:0}
 /* ============ SERVICES ============ */
 .svc-grid{margin-top:52px;display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(270px,100%),1fr))}
 .svc{position:relative;padding:30px 26px 26px;background:linear-gradient(180deg,var(--panel-2),var(--panel));border:1px solid var(--line);border-radius:18px;overflow:hidden;transition:transform .35s var(--ease),border-color .35s}
-.svc::before{content:"";position:absolute;inset:auto -40% -60% -40%;height:120%;background:radial-gradient(circle at 50% 100%,rgba(255,42,51,.28),transparent 60%);opacity:0;transition:opacity .35s}
-.svc:hover{transform:translateY(-6px);border-color:rgba(255,42,51,.55)}
+.svc::before{content:"";position:absolute;inset:auto -40% -60% -40%;height:120%;background:radial-gradient(circle at 50% 100%,rgba(59,140,255,.28),transparent 60%);opacity:0;transition:opacity .35s}
+.svc:hover{transform:translateY(-6px);border-color:rgba(59,140,255,.55)}
 .svc:hover::before{opacity:1}
 .svc > *{position:relative}
-.svc-icon{width:54px;height:54px;border-radius:14px;display:flex;align-items:center;justify-content:center;background:rgba(255,42,51,.12);color:var(--red-hot);border:1px solid rgba(255,42,51,.3)}
+.svc-icon{width:54px;height:54px;border-radius:14px;display:flex;align-items:center;justify-content:center;background:rgba(59,140,255,.12);color:var(--blue-hot);border:1px solid rgba(59,140,255,.3)}
 .svc h3{margin-top:22px;font-size:26px}
 .svc p{margin-top:10px;color:var(--muted);font-size:15px}
 .svc .more{margin-top:20px;display:inline-flex;align-items:center;gap:8px;background:none;border:0;padding:0;cursor:pointer;color:var(--text);font:italic 800 14px var(--display);letter-spacing:.1em;text-transform:uppercase}
-.svc .more:hover{color:var(--red-hot)}
-.svc.feature{grid-column:span 2;display:flex;flex-wrap:wrap;gap:28px;align-items:center;background:radial-gradient(circle at 100% 0,rgba(200,20,28,.35),transparent 55%),linear-gradient(180deg,var(--panel-2),var(--panel))}
+.svc .more:hover{color:var(--blue-hot)}
+.svc.feature{grid-column:span 2;display:flex;flex-wrap:wrap;gap:28px;align-items:center;background:radial-gradient(circle at 100% 0,rgba(26,95,224,.35),transparent 55%),linear-gradient(180deg,var(--panel-2),var(--panel))}
 @media (max-width:640px){.svc.feature{grid-column:auto;flex-direction:column;align-items:flex-start}}
 .tiers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;flex:1 1 300px;min-width:0}
 .tier{padding:16px;border-radius:14px;border:1px solid var(--line-2);background:rgba(0,0,0,.35)}
 .tier b{display:block;font:italic 900 22px var(--display);text-transform:uppercase}
 .tier small{color:var(--muted);font-size:13px;line-height:1.4;display:block;margin-top:4px}
-.tier .tag{display:inline-block;margin-top:10px;padding:3px 10px;border-radius:999px;background:rgba(255,42,51,.14);color:#FF7A80;font-size:12px;font-weight:600}
+.tier .tag{display:inline-block;margin-top:10px;padding:3px 10px;border-radius:999px;background:rgba(59,140,255,.14);color:#9CC3FF;font-size:12px;font-weight:600}
 
 /* ============ PAINT CORRECTION SLIDER ============ */
 .split{display:flex;flex-wrap:wrap;gap:48px;align-items:center}
@@ -147,21 +170,21 @@ p{margin:0}
   radial-gradient(circle at 70% 60%,rgba(255,255,255,.08) 0 3px,transparent 4px) 0 0/57px 49px,
   repeating-radial-gradient(circle at 62% 30%,rgba(255,255,255,.09) 0 1px,transparent 1px 9px),
   repeating-radial-gradient(circle at 25% 75%,rgba(255,255,255,.07) 0 1px,transparent 1px 7px),
-  linear-gradient(160deg,#6B1418,#4A0D10 60%,#3A0A0C);filter:saturate(.7)}
+  linear-gradient(160deg,#1B3A78,#122A5A 60%,#0C1C3D);filter:saturate(.7)}
 .paint.after{clip-path:inset(0 0 0 var(--x));background:
   linear-gradient(115deg,transparent 30%,rgba(255,255,255,.55) 42%,rgba(255,255,255,.08) 47%,transparent 55%),
   radial-gradient(ellipse at 70% 20%,rgba(255,255,255,.35),transparent 40%),
-  linear-gradient(160deg,#E0141E,#9A0B12 55%,#3D0306)}
+  linear-gradient(160deg,#3B8CFF,#1350C8 55%,#061C4A)}
 .paint.after::after{content:"";position:absolute;left:8%;right:8%;top:58%;height:2px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.7),transparent);filter:blur(.5px)}
 .cmp-label{position:absolute;top:16px;padding:6px 12px;font:italic 800 13px var(--display);letter-spacing:.12em;text-transform:uppercase;background:rgba(0,0,0,.65);border-radius:6px}
-.cmp-handle{position:absolute;top:0;bottom:0;left:var(--x);width:3px;margin-left:-1.5px;background:#fff;box-shadow:0 0 24px rgba(255,42,51,.9);pointer-events:none}
+.cmp-handle{position:absolute;top:0;bottom:0;left:var(--x);width:3px;margin-left:-1.5px;background:#fff;box-shadow:0 0 24px rgba(59,140,255,.9);pointer-events:none}
 .cmp-handle i{position:absolute;top:50%;left:50%;width:50px;height:50px;margin:-25px 0 0 -25px;border-radius:50%;background:#fff;color:#000;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 30px rgba(0,0,0,.6)}
 .compare input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:ew-resize}
-.compare:has(input:focus-visible){outline:2px solid var(--red-hot);outline-offset:3px}
+.compare:has(input:focus-visible){outline:2px solid var(--blue-hot);outline-offset:3px}
 .note{margin-top:12px;font-size:13px;color:var(--muted);text-align:center}
 .checks{margin:26px 0 0;padding:0;list-style:none;display:flex;flex-direction:column;gap:14px}
 .checks li{display:flex;gap:14px;align-items:flex-start}
-.checks li svg{flex:none;margin-top:3px;color:var(--red-hot)}
+.checks li svg{flex:none;margin-top:3px;color:var(--blue-hot)}
 .checks b{font-weight:600}
 
 /* ============ COATING / WATER BEADS ============ */
@@ -172,12 +195,12 @@ p{margin:0}
 .bead-demo[data-mode="bare"] .drop{border-radius:42% 58% 47% 53%/55% 41% 59% 45%;background:rgba(170,190,205,.12);box-shadow:none;transform:scale(2.6,1.7);filter:blur(1.5px)}
 .seg{display:inline-flex;padding:5px;gap:5px;border-radius:14px;background:var(--panel);border:1px solid var(--line-2);margin-top:26px}
 .seg button{min-height:46px;padding:0 20px;border:0;border-radius:10px;background:transparent;color:var(--muted);cursor:pointer;font:italic 800 14px var(--display);letter-spacing:.08em;text-transform:uppercase;transition:all .25s}
-.seg button[aria-pressed="true"]{background:var(--red);color:#fff}
+.seg button[aria-pressed="true"]{background:var(--blue);color:#fff}
 .bead-caption{position:absolute;left:18px;bottom:16px;right:18px;font-size:14px;color:var(--chrome)}
 
 /* ============ PROCESS ============ */
 .steps{margin-top:56px;display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));counter-reset:s}
-.step{position:relative;padding:28px 22px;border-left:3px solid var(--red);background:linear-gradient(90deg,rgba(200,20,28,.12),transparent 70%)}
+.step{position:relative;padding:28px 22px;border-left:3px solid var(--blue);background:linear-gradient(90deg,rgba(26,95,224,.12),transparent 70%)}
 .step::before{counter-increment:s;content:"0" counter(s);font:italic 900 52px/1 var(--display);color:transparent;-webkit-text-stroke:1.5px rgba(255,255,255,.35)}
 .step h3{margin-top:12px;font-size:22px}
 .step p{margin-top:8px;color:var(--muted);font-size:15px}
@@ -189,12 +212,12 @@ p{margin:0}
 .chips{margin-top:14px;display:flex;flex-wrap:wrap;gap:10px}
 .chip{min-height:46px;padding:0 18px;border-radius:12px;border:1px solid var(--line-2);background:rgba(255,255,255,.03);color:var(--text);font:500 14px var(--body);cursor:pointer;display:inline-flex;align-items:center;gap:8px;transition:all .2s}
 .chip:hover{border-color:rgba(255,255,255,.35)}
-.chip[aria-pressed="true"]{background:var(--red);border-color:var(--red-hot);color:#fff;box-shadow:0 8px 24px -10px rgba(255,42,51,.8)}
+.chip[aria-pressed="true"]{background:var(--blue);border-color:var(--blue-hot);color:#fff;box-shadow:0 8px 24px -10px rgba(59,140,255,.8)}
 .fields{margin-top:26px;display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr))}
 .fields label{display:flex;flex-direction:column;gap:6px;font-size:14px;color:var(--chrome);font-weight:500}
 .fields input{min-height:50px;padding:0 14px;border-radius:12px;border:1px solid var(--line-2);background:#000;color:var(--text);font:15px var(--body);color-scheme:dark}
 .fields input::placeholder{color:#6F717B}
-.q-summary{flex:1 1 340px;min-width:0;padding:30px;border-radius:22px;background:linear-gradient(160deg,rgba(200,20,28,.25),rgba(0,0,0,.2) 60%),var(--panel);border:1px solid rgba(255,42,51,.4);display:flex;flex-direction:column}
+.q-summary{flex:1 1 340px;min-width:0;padding:30px;border-radius:22px;background:linear-gradient(160deg,rgba(26,95,224,.25),rgba(0,0,0,.2) 60%),var(--panel);border:1px solid rgba(59,140,255,.4);display:flex;flex-direction:column}
 .q-msg{margin-top:16px;flex:1;min-height:200px;padding:18px;border-radius:14px;background:#000;border:1px solid var(--line);font:13px/1.7 ui-monospace,Menlo,monospace;color:#D9DAE0;white-space:pre-line}
 .q-summary .btn{margin-top:18px;width:100%}
 .q-fine{margin-top:10px;font-size:12px;color:var(--muted);text-align:center}
@@ -208,32 +231,101 @@ p{margin:0}
 .score .btn{margin-top:22px}
 .mentions{flex:2 1 480px;display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr))}
 .mention{padding:24px;border-radius:18px;background:var(--panel);border:1px solid var(--line)}
-.mention svg{color:var(--red-hot)}
+.mention svg{color:var(--blue-hot)}
 .mention h3{margin-top:14px;font-size:20px}
 .mention p{margin-top:6px;color:var(--muted);font-size:14px}
+.review{display:flex;flex-direction:column;padding:28px;border-radius:18px;background:linear-gradient(180deg,var(--panel-2),var(--panel));border:1px solid var(--line);margin:0}
+.review .g{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:var(--chrome)}
+.review blockquote{margin:18px 0 0;flex:1;font-size:17px;line-height:1.6;color:var(--text)}
+.review blockquote::before{content:"“";display:block;height:30px;margin-bottom:10px;font:italic 900 64px/1 var(--display);color:var(--blue-hot);overflow:hidden}
+.review figcaption{margin-top:22px;padding-top:16px;border-top:1px solid var(--line);display:flex;align-items:center;gap:12px}
+.review .av{flex:none;width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:var(--grey-2);font:italic 800 16px var(--display);color:#fff}
+.review cite{font-style:normal;font-weight:600}
+.review cite small{display:block;font-weight:400;font-size:13px;color:var(--muted)}
+
+/* ============ VIDEOS: "rack" display ============ */
+.rack{position:relative;margin-top:56px}
+/* chrome rail the frames hang from */
+.rack::before{content:"";position:absolute;left:0;right:0;top:0;height:12px;border-radius:6px;
+  background:radial-gradient(circle,#0B0D12 0 2.5px,transparent 3px) 0 50%/90px 12px repeat-x,linear-gradient(180deg,#F4F5F8,#9DA2AD 45%,#4A4E58 55%,#C9CCD3);
+  box-shadow:0 10px 30px -10px rgba(59,140,255,.6),inset 0 -1px 0 rgba(0,0,0,.4)}
+.rack-row{display:flex;gap:28px;justify-content:center;overflow-x:auto;scroll-snap-type:x mandatory;padding:34px 4px 18px;scrollbar-width:thin;scrollbar-color:var(--blue) transparent}
+.rk{flex:0 0 auto;width:min(260px,68vw);scroll-snap-align:center;position:relative;align-self:flex-start}
+.rk.wide{width:min(480px,86vw)}
+/* hanging straps */
+.rk::before,.rk::after{content:"";position:absolute;top:-34px;width:3px;height:34px;background:linear-gradient(180deg,#C9CCD3,#5B606B)}
+.rk::before{left:22%}.rk::after{right:22%}
+.rk-frame{position:relative;padding:2px;background:linear-gradient(160deg,#F4F5F8 0%,#6E7480 30%,var(--blue-hot) 70%,var(--blue-deep));
+  clip-path:polygon(18px 0,100% 0,100% calc(100% - 18px),calc(100% - 18px) 100%,0 100%,0 18px);filter:drop-shadow(0 24px 40px rgba(26,95,224,.35))}
+.rk.wide .rk-screen{aspect-ratio:16/9}
+.rk-screen{position:relative;aspect-ratio:9/16;overflow:hidden;background:#05070B;container-type:size;
+  clip-path:polygon(17px 0,100% 0,100% calc(100% - 17px),calc(100% - 17px) 100%,0 100%,0 17px)}
+/* Instagram's player, cropped to the video only (its profile bar sits 54px above the video, likes and comments below) */
+.rk-screen iframe{position:absolute;border:0;top:-54px;width:80cqh;left:calc(50% - 40cqh);height:calc(100cqh + 320px)}
+.rk-screen video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.rk-sound{position:absolute;right:12px;bottom:12px;z-index:2;width:40px;height:40px;border-radius:50%;border:1px solid rgba(255,255,255,.25);background:rgba(0,0,0,.55);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);color:#fff;display:flex;align-items:center;justify-content:center;cursor:pointer;transition:background .2s,border-color .2s}
+.rk-sound:hover,.rk-sound[aria-pressed="true"]{background:var(--blue);border-color:var(--blue-hot)}
+.rk-sound .on{display:none}.rk-sound[aria-pressed="true"] .on{display:block}.rk-sound[aria-pressed="true"] .off{display:none}
+.rk-screen::after{content:"";position:absolute;inset:0;pointer-events:none;box-shadow:inset 0 0 0 1px rgba(255,255,255,.08),inset 0 -60px 60px -40px rgba(0,0,0,.6)}
+.rk-cap{margin-top:14px;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.rk-cap b{font:italic 900 30px/1 var(--display);color:transparent;-webkit-text-stroke:1.2px rgba(255,255,255,.45)}
+.rk-cap span{display:block;font-size:13px;color:var(--muted)}
+.rk-cap .num{display:flex;align-items:center;gap:10px}
+.mini{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 12px;border-radius:999px;border:1px solid var(--line-2);background:var(--grey);color:var(--chrome);font-size:12px;font-weight:600;text-decoration:none;white-space:nowrap;transition:border-color .2s,color .2s}
+.mini:hover{border-color:var(--blue-hot);color:#fff}
+@media (max-width:980px){.rack-row{justify-content:flex-start}}
 
 /* ============ LOCATION ============ */
-.loc{display:flex;flex-wrap:wrap;gap:24px;margin-top:50px}
-.loc-info{flex:1 1 340px;min-width:0;padding:32px;border-radius:22px;background:var(--panel);border:1px solid var(--line);display:flex;flex-direction:column;gap:22px}
+.locs{margin-top:50px;display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(min(420px,100%),1fr))}
+.loc-card{display:flex;flex-direction:column;border-radius:22px;overflow:hidden;background:linear-gradient(180deg,var(--panel-2),var(--panel));border:1px solid var(--line)}
+.loc-media{position:relative;aspect-ratio:16/10;background:var(--grey);border-bottom:1px solid var(--line)}
+.loc-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.loc-media iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:grayscale(.25) contrast(1.05)}
+.loc-body{flex:1;display:flex;flex-direction:column;gap:18px;padding:28px}
+.loc-tag{align-self:flex-start;padding:5px 12px;border-radius:999px;background:rgba(59,140,255,.14);border:1px solid rgba(59,140,255,.35);color:#9CC3FF;font-size:12px;font-weight:600;letter-spacing:.04em}
+.loc-body h3{font-size:30px}
+.loc-body h3 small{display:block;margin-top:6px;font:500 15px var(--body);text-transform:none;letter-spacing:0;color:var(--muted)}
+.contact{margin-top:24px;padding:28px;border-radius:22px;background:var(--panel);border:1px solid var(--line);display:grid;gap:22px 28px;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr))}
 .loc-row{display:flex;gap:14px;align-items:flex-start}
-.loc-row svg{flex:none;color:var(--red-hot);margin-top:2px}
+.loc-row svg{flex:none;color:var(--blue-hot);margin-top:2px}
 .loc-row b{display:block;font:italic 800 14px var(--display);letter-spacing:.1em;text-transform:uppercase;color:var(--chrome)}
 .loc-row span,.loc-row a{color:var(--text);text-decoration:none}
-.loc-row a:hover{color:var(--red-hot)}
+.loc-row a:hover{color:var(--blue-hot)}
 .loc-btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto}
 .loc-btns .btn{min-height:48px;font-size:14px;padding:0 18px}
-.map{flex:1.4 1 420px;min-width:0;min-height:420px;border-radius:22px;overflow:hidden;border:1px solid var(--line-2);filter:grayscale(.2) contrast(1.05)}
-.map iframe{width:100%;height:100%;min-height:420px;border:0;display:block}
+
+/* ============ SOCIAL ============ */
+.social{display:flex;flex-wrap:wrap;gap:10px}
+.soc{display:inline-flex;align-items:center;gap:10px;min-height:46px;padding:0 16px;border-radius:12px;border:1px solid var(--line-2);background:var(--grey);color:var(--text);text-decoration:none;font-size:14px;font-weight:600;transition:border-color .2s,background .2s,transform .2s}
+.soc:hover{border-color:var(--blue-hot);background:var(--grey-2);transform:translateY(-2px)}
+.soc svg{flex:none;color:var(--blue-hot)}
+.contact .social-row{grid-column:1/-1;padding-top:22px;border-top:1px solid var(--line)}
+
+/* ============ MAGNUS PLUS HIGHLIGHTS ============ */
+.plus{position:relative;background:linear-gradient(180deg,transparent,rgba(42,45,53,.35) 30%,rgba(42,45,53,.35) 70%,transparent)}
+.plus-grid{margin-top:52px;display:flex;flex-wrap:wrap;gap:24px;align-items:stretch}
+.plus-photo{flex:1 1 420px;min-width:0;margin:0;position:relative;border-radius:22px;overflow:hidden;border:1px solid var(--line-2);min-height:340px;background:var(--grey)}
+.plus-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.plus-photo figcaption{position:absolute;left:0;right:0;bottom:0;padding:48px 22px 18px;background:linear-gradient(to top,rgba(0,0,0,.85),transparent);font:italic 800 15px var(--display);letter-spacing:.1em;text-transform:uppercase}
+.plus-photo figcaption span{display:block;margin-top:2px;font:500 13px var(--body);letter-spacing:0;text-transform:none;color:var(--chrome)}
+.plus-list{flex:1.2 1 460px;min-width:0;display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr))}
+.hl{position:relative;padding:24px;border-radius:18px;background:linear-gradient(180deg,var(--panel-2),var(--panel));border:1px solid var(--line);display:flex;flex-direction:column;transition:transform .35s var(--ease),border-color .35s}
+.hl:hover{transform:translateY(-4px);border-color:rgba(59,140,255,.55)}
+.hl .svc-icon{width:48px;height:48px;border-radius:12px}
+.hl h3{margin-top:18px;font-size:24px}
+.hl p{margin-top:8px;color:var(--muted);font-size:15px;flex:1}
+.hl .more{margin-top:16px;align-self:flex-start;display:inline-flex;align-items:center;gap:8px;min-height:44px;background:none;border:0;padding:0;cursor:pointer;color:var(--text);font:italic 800 14px var(--display);letter-spacing:.1em;text-transform:uppercase}
+.hl .more:hover{color:var(--blue-hot)}
 
 /* ============ CTA + FOOTER ============ */
-.cta{position:relative;overflow:hidden;padding:90px 0;text-align:center;background:radial-gradient(ellipse at 50% 120%,rgba(200,20,28,.55),transparent 60%),#000;border-top:1px solid var(--line)}
+.cta{position:relative;overflow:hidden;padding:90px 0;text-align:center;background:radial-gradient(ellipse at 50% 120%,rgba(26,95,224,.55),transparent 60%),#000;border-top:1px solid var(--line)}
 .cta h2{font-size:clamp(40px,6vw,84px)}
 .cta .lead{margin:16px auto 0}
 .cta .hero-ctas{animation:none}
 footer{border-top:1px solid var(--line);padding:46px 0 90px;color:var(--muted);font-size:14px}
 footer .wrap{display:flex;flex-wrap:wrap;gap:24px;justify-content:space-between;align-items:center}
-footer img{height:54px;width:auto}
-.credit a{color:var(--chrome)}
+footer img{height:54px;width:auto;filter:var(--logo-filter)}
+footer .social .soc{min-height:44px;padding:0 12px}
 
 /* floating WhatsApp */
 .fab{position:fixed;right:20px;bottom:20px;z-index:70;width:60px;height:60px;border-radius:50%;background:var(--wa);display:flex;align-items:center;justify-content:center;box-shadow:0 12px 30px rgba(0,0,0,.5);transition:transform .2s}
@@ -253,25 +345,18 @@ footer img{height:54px;width:auto}
 </head>
 <body>
 
-<!-- Concept ribbon: remove once the client approves -->
-<div class="ribbon" id="ribbon">
-  <div class="wrap">
-    <span><b>Website concept</b> prepared for Magnus Detailing · design preview, not the live site</span>
-    <button type="button" aria-label="Hide this notice" id="ribbonClose">×</button>
-  </div>
-</div>
-
 <header class="nav">
   <div class="wrap">
     <a class="nav-logo" href="#top" aria-label="Magnus Detailing home"><img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-logo alt="Magnus Detailing" width="640" height="242"></a>
     <nav class="nav-links" id="navLinks" aria-label="Main">
+      <a href="#magnus-plus">Magnus Plus</a>
       <a href="#services">Services</a>
       <a href="#coating">Coating</a>
       <a href="#process">Process</a>
       <a href="#reviews">Reviews</a>
       <a href="#location">Location</a>
     </nav>
-    <a class="btn btn-red" data-wa="Hi Magnus Detailing! I'd like to ask about your services." href="#" target="_blank" rel="noopener">Book Now</a>
+    <a class="btn btn-blue" data-wa="Hi Magnus Detailing! I'd like to ask about your services." href="#" target="_blank" rel="noopener">Book Now</a>
     <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
       <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
     </button>
@@ -294,9 +379,9 @@ footer img{height:54px;width:auto}
       <div class="shine" aria-hidden="true"></div>
     </div>
     <h1>Showroom shine.<br><span>Built to last.</span></h1>
-    <p class="lead">Nano &amp; diamond coating, paint correction and premium detailing in Kota Damansara — done by hand, explained clearly, finished properly.</p>
+    <p class="lead">Detailing, coating, window tint and soundproofing — by Magnus Detailing and Magnus Plus. Done by hand, explained clearly, finished properly.</p>
     <div class="hero-ctas">
-      <a class="btn btn-red" data-wa="Hi Magnus Detailing! I'd like to get a quote for my car." href="#" target="_blank" rel="noopener">
+      <a class="btn btn-blue" data-wa="Hi Magnus Detailing! I'd like to get a quote for my car." href="#" target="_blank" rel="noopener">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-5A8 8 0 1 1 21 12z"/></svg>
         Get a quote on WhatsApp</a>
       <a class="btn btn-ghost" href="#services">View services</a>
@@ -311,6 +396,49 @@ footer img{height:54px;width:auto}
 </section>
 
 <div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee"></div></div>
+
+<!-- ================= MAGNUS PLUS HIGHLIGHTS ================= -->
+<section class="section plus" id="magnus-plus">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="kicker">By Magnus Plus</span>
+      <h2 class="h2">Detailing. Coating.<br><span class="chrome">Tint. Soundproof.</span></h2>
+      <p class="lead">Magnus Plus Auto Detailing Sdn Bhd is our second studio, with everything under one roof: full detailing, long-lasting coating, window tint and cabin soundproofing.</p>
+    </div>
+    <div class="plus-grid">
+      <figure class="plus-photo reveal">
+        <img src="images/magnus-plus-showroom.webp" srcset="images/magnus-plus-showroom-400.webp 400w, images/magnus-plus-showroom.webp 680w" sizes="(max-width: 860px) 92vw, 560px" alt="Reception and customer lounge at the Magnus Plus Auto Detailing studio" width="680" height="510" loading="lazy">
+        <figcaption>Magnus Plus<span>Auto Detailing Sdn Bhd</span></figcaption>
+      </figure>
+      <div class="plus-list">
+        <article class="hl reveal">
+          <div class="svc-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.8 4.2L18 9l-4.2 1.8L12 15l-1.8-4.2L6 9l4.2-1.8z"/><path d="M19 15l.8 1.7 1.7.8-1.7.8L19 20l-.8-1.7-1.7-.8 1.7-.8z"/></svg></div>
+          <h3>Detailing</h3>
+          <p>Inside and out: deep clean, decontamination and polish, all done by hand.</p>
+          <button class="more" data-service="Full detailing">Get quote →</button>
+        </article>
+        <article class="hl reveal">
+          <div class="svc-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></div>
+          <h3>Coating</h3>
+          <p>Nano and diamond coating for deep gloss, easier washing and lasting paint protection.</p>
+          <button class="more" data-service="Coating">Get quote →</button>
+        </article>
+        <article class="hl reveal">
+          <div class="svc-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 18h16l-2.5-8.5A2 2 0 0 0 15.6 8H8.4a2 2 0 0 0-1.9 1.5z"/><path d="M9 8l-2 10M15 8l2 10" opacity=".5"/><circle cx="18" cy="4" r="2"/></svg></div>
+          <h3>Window tint</h3>
+          <p>Heat-rejecting film that keeps the cabin cooler, cuts glare and adds privacy.</p>
+          <button class="more" data-service="Window tint">Get quote →</button>
+        </article>
+        <article class="hl reveal">
+          <div class="svc-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4z"/><path d="m22 9-6 6M16 9l6 6"/></svg></div>
+          <h3>Soundproofing</h3>
+          <p>Damping and insulation for doors, floor and boot to cut road and tyre noise.</p>
+          <button class="more" data-service="Soundproofing">Get quote →</button>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
 
 <!-- ================= SERVICES ================= -->
 <section class="section" id="services">
@@ -410,7 +538,7 @@ footer img{height:54px;width:auto}
     <div class="reveal">
       <div class="compare" id="compare">
         <div class="paint before" aria-hidden="true"><span class="cmp-label" style="left:16px">Before</span></div>
-        <div class="paint after" aria-hidden="true"><span class="cmp-label" style="right:16px;background:var(--red)">After</span></div>
+        <div class="paint after" aria-hidden="true"><span class="cmp-label" style="right:16px;background:var(--blue)">After</span></div>
         <div class="cmp-handle" aria-hidden="true"><i><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6-6 6 6 6M15 6l6 6-6 6"/></svg></i></div>
         <input type="range" min="0" max="100" value="50" id="split" aria-label="Compare paint before and after correction">
       </div>
@@ -504,13 +632,33 @@ footer img{height:54px;width:auto}
         <small>from 750+ Google reviews</small>
         <a class="btn btn-ghost" id="gReviews" href="#" target="_blank" rel="noopener">Read reviews on Google</a>
       </div>
-      <!-- Themes summarised from public Google reviews. TODO: replace with real quotes the owner approves. -->
+      <!-- Real Google reviews, quoted as excerpts ("…" marks cut text). Full text: Google Maps listing. -->
       <div class="mentions">
-        <div class="mention reveal"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-5A8 8 0 1 1 21 12z"/></svg><h3>Clear explanations</h3><p>Customers often mention the team explaining the work and options before starting.</p></div>
-        <div class="mention reveal"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg><h3>Attention to detail</h3><p>Reviews highlight cars coming back looking close to new.</p></div>
-        <div class="mention reveal"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg><h3>Quality coating, fair price</h3><p>Coating jobs are a favourite topic — good results at a good price.</p></div>
-        <div class="mention reveal"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M14.5 14.2c3 .2 5.5 2.6 5.5 5.8"/></svg><h3>Friendly team</h3><p>A welcoming crew that customers keep coming back to.</p></div>
+        <figure class="review reveal">
+          <span class="g"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M23.5 12.3c0-.8-.1-1.6-.2-2.3H12v4.5h6.5a5.5 5.5 0 0 1-2.4 3.6v3h3.9c2.3-2.1 3.5-5.2 3.5-8.8z"/><path fill="#34A853" d="M12 24c3.2 0 6-1.1 8-2.9l-3.9-3c-1.1.7-2.5 1.2-4.1 1.2-3.1 0-5.8-2.1-6.7-5H1.3v3.1A12 12 0 0 0 12 24z"/><path fill="#FBBC05" d="M5.3 14.3a7.2 7.2 0 0 1 0-4.6V6.6H1.3a12 12 0 0 0 0 10.8z"/><path fill="#EA4335" d="M12 4.8c1.8 0 3.4.6 4.6 1.8l3.4-3.4A12 12 0 0 0 1.3 6.6l4 3.1c.9-2.9 3.6-4.9 6.7-4.9z"/></svg>Google review</span>
+          <blockquote>…the owner took the time to thoroughly explain everything about my car and the available packages … Now, my windscreen looks amazing!</blockquote>
+          <figcaption><span class="av" aria-hidden="true">K</span><cite>Kah Wai Chad<small>Google reviewer</small></cite></figcaption>
+        </figure>
+        <figure class="review reveal">
+          <span class="g"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M23.5 12.3c0-.8-.1-1.6-.2-2.3H12v4.5h6.5a5.5 5.5 0 0 1-2.4 3.6v3h3.9c2.3-2.1 3.5-5.2 3.5-8.8z"/><path fill="#34A853" d="M12 24c3.2 0 6-1.1 8-2.9l-3.9-3c-1.1.7-2.5 1.2-4.1 1.2-3.1 0-5.8-2.1-6.7-5H1.3v3.1A12 12 0 0 0 12 24z"/><path fill="#FBBC05" d="M5.3 14.3a7.2 7.2 0 0 1 0-4.6V6.6H1.3a12 12 0 0 0 0 10.8z"/><path fill="#EA4335" d="M12 4.8c1.8 0 3.4.6 4.6 1.8l3.4-3.4A12 12 0 0 0 1.3 6.6l4 3.1c.9-2.9 3.6-4.9 6.7-4.9z"/></svg>Google review</span>
+          <blockquote>It’s money well spent for the attention to detail and service provided by Mr Levis. … Highly recommended.</blockquote>
+          <figcaption><span class="av" aria-hidden="true">B</span><cite>Ben Lee<small>Google reviewer</small></cite></figcaption>
+        </figure>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= VIDEOS ================= -->
+<section class="section" id="videos" style="padding-top:40px">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="kicker">On Instagram</span>
+      <h2 class="h2">Watch us <span class="chrome">work.</span></h2>
+      <p class="lead">Real cars, real finishes: straight from our studios in Kota Damansara.</p>
+    </div>
+    <div class="rack reveal">
+      <div class="rack-row" id="reels"></div>
     </div>
   </div>
 </section>
@@ -520,23 +668,51 @@ footer img{height:54px;width:auto}
   <div class="wrap">
     <div class="reveal">
       <span class="kicker">Visit us</span>
-      <h2 class="h2">Find the <span class="chrome">studio.</span></h2>
+      <h2 class="h2">Two studios. <span class="chrome">One standard.</span></h2>
     </div>
-    <div class="loc">
-      <div class="loc-info reveal">
-        <div class="loc-row"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><div><b>Address</b><span>B8-1-3, Jalan Teknologi PJU 2/1A, Sek 2,<br>47810 Kota Damansara, Selangor</span></div></div>
-        <div class="loc-row"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><b>Hours</b><span>Monday – Sunday · 9:30am – 7:30pm</span></div></div>
-        <div class="loc-row"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><div><b>Call / WhatsApp</b><a id="telLink" href="#"></a></div></div>
-        <div class="loc-row"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><div><b>Email</b><a id="mailLink" href="#"></a></div></div>
-        <div class="loc-row"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg><div><b>Payment</b><span>Credit / debit card &amp; tap-to-pay</span></div></div>
-        <div class="loc-btns">
-          <a class="btn btn-red" id="gmaps" href="#" target="_blank" rel="noopener">Google Maps</a>
-          <a class="btn btn-ghost" id="waze" href="#" target="_blank" rel="noopener">Waze</a>
+    <div class="locs">
+      <article class="loc-card reveal">
+        <div class="loc-media">
+          <img src="images/magnus-detailing-shopfront.webp" alt="Magnus Detailing Coating &amp; Car Wash shopfront in Kota Damansara, with a red car wrapped in a gift bow out front" width="382" height="510" loading="lazy" style="object-position:50% 14%">
         </div>
-      </div>
-      <div class="map reveal">
-        <iframe title="Magnus Detailing on Google Maps" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
-          src="https://www.google.com/maps?q=Magnus+Detailing+Coating+and+Car+Wash,+Kota+Damansara&z=16&output=embed"></iframe>
+        <div class="loc-body">
+          <span class="loc-tag">Kota Damansara</span>
+          <h3>Magnus Detailing<small>Coating &amp; Car Wash</small></h3>
+          <div class="loc-row"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><div><b>Address</b><span>B8-1-3, Jalan Teknologi PJU 2/1A, Sek 2,<br>47810 Kota Damansara, Selangor</span></div></div>
+          <div class="loc-row"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><b>Hours</b><span>Monday – Sunday · 9:30am – 7:30pm</span></div></div>
+          <div class="loc-row"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><div><b>Call / WhatsApp</b><a href="tel:+60163459069">016-345 9069</a></div></div>
+          <div class="loc-btns">
+            <a class="btn btn-blue" id="gmaps" href="#" target="_blank" rel="noopener">Google Maps</a>
+            <a class="btn btn-ghost" id="waze" href="#" target="_blank" rel="noopener">Waze</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="loc-card reveal">
+        <div class="loc-media">
+          <img src="images/magnus-plus-showroom.webp" srcset="images/magnus-plus-showroom-400.webp 400w, images/magnus-plus-showroom.webp 680w" sizes="(max-width: 860px) 92vw, 560px" alt="Inside Magnus Plus Auto Detailing: reception counter, product display and glass doors to the workshop" width="680" height="510" loading="lazy">
+        </div>
+        <div class="loc-body">
+          <span class="loc-tag">Detailing · Coating · Tint · Soundproof</span>
+          <h3>Magnus Plus<small>Auto Detailing Sdn Bhd</small></h3>
+          <div class="loc-row"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><div><b>Address</b><span>B5-1-1, Jalan Teknologi PJU 2/1A, Sek 2,<br>47810 Kota Damansara, Selangor</span></div></div>
+          <div class="loc-row"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><b>Hours</b><span>Monday – Sunday · 9:30am – 7:30pm</span></div></div>
+          <div class="loc-row"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><div><b>Call</b><a href="tel:+60149010061">014-901 0061</a></div></div>
+          <div class="loc-btns">
+            <a class="btn btn-blue" id="gmapsPlus" href="#" target="_blank" rel="noopener">Google Maps</a>
+            <a class="btn btn-ghost" id="wazePlus" href="#" target="_blank" rel="noopener">Waze</a>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <div class="contact reveal">
+      <div class="loc-row"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><div><b>WhatsApp booking</b><a id="telLink" href="#"></a></div></div>
+      <div class="loc-row"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><div><b>Email</b><a id="mailLink" href="#"></a></div></div>
+      <div class="loc-row"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg><div><b>Payment</b><span>Credit / debit card &amp; tap-to-pay</span></div></div>
+      <div class="social-row">
+        <div class="loc-row" style="margin-bottom:14px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8a3 3 0 1 0-2.8-4M6 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM18 22a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg><div><b>Follow us</b><span>Latest work, before &amp; afters and promos</span></div></div>
+        <div class="social" data-social></div>
       </div>
     </div>
   </div>
@@ -545,10 +721,10 @@ footer img{height:54px;width:auto}
 <!-- ================= CTA ================= -->
 <section class="cta">
   <div class="wrap">
-    <h2 class="reveal">Ready to make it <span style="color:var(--red-hot)">shine?</span></h2>
+    <h2 class="reveal">Ready to make it <span style="color:var(--blue-hot)">shine?</span></h2>
     <p class="lead reveal">Send us your car model on WhatsApp — we'll recommend the right package and slot you in.</p>
     <div class="hero-ctas reveal">
-      <a class="btn btn-red" data-wa="Hi Magnus Detailing! I'd like to book a slot." href="#" target="_blank" rel="noopener">Book on WhatsApp</a>
+      <a class="btn btn-blue" data-wa="Hi Magnus Detailing! I'd like to book a slot." href="#" target="_blank" rel="noopener">Book on WhatsApp</a>
       <a class="btn btn-ghost" href="#quote">Build a quote</a>
     </div>
   </div>
@@ -559,8 +735,8 @@ footer img{height:54px;width:auto}
 <footer>
   <div class="wrap">
     <img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-logo alt="Magnus Detailing" width="640" height="242">
-    <div>© <span id="year">2026</span> Magnus Detailing Coating &amp; Car Wash · Kota Damansara</div>
-    <div class="credit">Website by <a href="#" id="devLink">Ivan</a></div>
+    <div>© <span id="year">2026</span> Magnus Detailing Coating &amp; Car Wash · Magnus Plus Auto Detailing Sdn Bhd</div>
+    <nav class="social" data-social aria-label="Social media"></nav>
   </div>
 </footer>
 
@@ -571,16 +747,34 @@ footer img{height:54px;width:auto}
 <script>
 /* ============ CONFIG ============ */
 const CONFIG = {
-  whatsapp: '60163459069',            // from magnusdetailling.com — confirm with owner (Google listing shows +60 12-540 0061)
+  whatsapp: '60163459069',            // main booking line (confirmed)
   phoneDisplay: '016-345 9069',
   email: 'magnusdetailing2022@gmail.com',
   mapsUrl: 'https://maps.google.com/maps?cid=11125409124860102894',
   wazeUrl: 'https://waze.com/ul?ll=3.1500109,101.5744379&navigate=yes',
-  devUrl: '#'                          // TODO: your portfolio link
+
+  // Magnus Plus Auto Detailing Sdn Bhd
+  plusMapsUrl: 'https://maps.app.goo.gl/2qJQJkSNzefTg9S56',
+  plusWazeUrl: 'https://waze.com/ul?ll=3.1500994,101.5751069&navigate=yes',
+
+  social: {
+    instagram: 'https://www.instagram.com/detailingmagnus/',
+    xiaohongshu: 'https://xhslink.com/m/5u3iq9hkL7T',
+    facebook: 'https://www.facebook.com/share/1CWSiEFN4m/'
+  },
+
+  // "Watch us work" videos, shown left to right. They play silently on loop when scrolled into view.
+  // src = video file, poster = still shown before it loads, landscape = true for wide videos.
+  // (Alternatively use { id: 'CODE' } from an instagram.com/reel/CODE/ link to show Instagram's player.)
+  reels: [
+    { src: 'videos/reel-03-magnus-plus-ep2.mp4', poster: 'videos/reel-03-magnus-plus-ep2.jpg', label: 'Magnus Plus · Ep. 2' },
+    { src: 'videos/reel-01-art-of-automotive.mp4', poster: 'videos/reel-01-art-of-automotive.jpg', label: 'The art of automotive', landscape: true },
+    { src: 'videos/reel-02-crown.mp4', poster: 'videos/reel-02-crown.jpg', label: 'Toyota Crown' }
+  ]
 };
 const SIZES = ['Sedan / Hatchback', 'SUV / Crossover', 'MPV / 4x4 / Pickup'];
-const SERVICES = ['Nano coating', 'Diamond coating', 'Paint correction', 'Polish & wax', 'Premium wash', 'Cushion wash / interior', 'Engine wash', 'Paint touch-up', 'Flood car restoration', 'Accessories installation'];
-const MARQUEE = ['Nano coating', 'Diamond coating', 'Paint correction', 'Polish & wax', 'Premium wash', 'Cushion wash', 'Engine wash', 'Flood car restoration', 'Paint touch-up'];
+const SERVICES = ['Nano coating', 'Diamond coating', 'Full detailing', 'Window tint', 'Soundproofing', 'Paint correction', 'Polish & wax', 'Premium wash', 'Cushion wash / interior', 'Engine wash', 'Paint touch-up', 'Flood car restoration', 'Accessories installation'];
+const MARQUEE = ['Detailing', 'Nano coating', 'Diamond coating', 'Window tint', 'Soundproofing', 'Paint correction', 'Polish & wax', 'Premium wash', 'Cushion wash', 'Engine wash', 'Flood car restoration'];
 
 const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
@@ -593,11 +787,76 @@ $$('[data-wa]').forEach(a => a.href = wa(a.dataset.wa));
 $('#telLink').href = 'tel:+' + CONFIG.whatsapp; $('#telLink').textContent = CONFIG.phoneDisplay;
 $('#mailLink').href = 'mailto:' + CONFIG.email; $('#mailLink').textContent = CONFIG.email;
 $('#gmaps').href = CONFIG.mapsUrl; $('#gReviews').href = CONFIG.mapsUrl; $('#waze').href = CONFIG.wazeUrl;
-$('#devLink').href = CONFIG.devUrl;
+
+/* Magnus Plus location */
+$('#gmapsPlus').href = CONFIG.plusMapsUrl;
+$('#wazePlus').href = CONFIG.plusWazeUrl;
+
+/* "Watch us work" rack */
+CONFIG.reels.forEach((r, i) => {
+  const item = document.createElement('figure'); item.className = 'rk'; item.style.margin = '0';
+  const frame = document.createElement('div'); frame.className = 'rk-frame';
+  const screen = document.createElement('div'); screen.className = 'rk-screen';
+  if (r.landscape) item.classList.add('wide');
+  if (r.src) {
+    const v = document.createElement('video');
+    Object.assign(v, { src: r.src, muted: true, loop: true, playsInline: true, preload: 'none' });
+    if (r.poster) v.poster = r.poster;
+    v.setAttribute('aria-label', r.label);
+    v.setAttribute('playsinline', '');
+    /* if a file's shape doesn't match its "landscape" setting, fix the frame once the video loads */
+    v.addEventListener('loadedmetadata', () => item.classList.toggle('wide', v.videoWidth > v.videoHeight));
+    screen.appendChild(v);
+    if ('IntersectionObserver' in window && !reduce) {
+      new IntersectionObserver(([e]) => e.isIntersecting ? v.play().catch(() => {}) : v.pause(), { threshold: .4 }).observe(v);
+      const snd = document.createElement('button');
+      snd.type = 'button'; snd.className = 'rk-sound'; snd.setAttribute('aria-pressed', 'false'); snd.setAttribute('aria-label', 'Sound for ' + r.label);
+      snd.innerHTML = '<svg class="off" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4z"/><path d="m22 9-6 6M16 9l6 6"/></svg><svg class="on" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/></svg>';
+      snd.addEventListener('click', () => {
+        const on = v.muted;
+        $$('#reels video').forEach(o => { o.muted = true; });
+        $$('#reels .rk-sound').forEach(b => b.setAttribute('aria-pressed', 'false'));
+        v.muted = !on; snd.setAttribute('aria-pressed', String(on));
+        if (on) v.play().catch(() => {});
+      });
+      frame.appendChild(snd);
+    } else v.controls = true;
+  } else {
+    const f = document.createElement('iframe');
+    f.src = `https://www.instagram.com/reel/${r.id}/embed/`;
+    f.title = r.label + ' (video)'; f.loading = 'lazy'; f.allow = 'encrypted-media; fullscreen'; f.setAttribute('scrolling', 'no');
+    screen.appendChild(f);
+  }
+  frame.appendChild(screen); item.appendChild(frame);
+  const cap = document.createElement('figcaption'); cap.className = 'rk-cap';
+  cap.innerHTML = `<div class="num"><b>0${i + 1}</b><span></span></div><a class="mini" target="_blank" rel="noopener">Visit profile <span aria-hidden="true">↗</span></a>`;
+  cap.querySelector('.num span').textContent = r.label;
+  cap.querySelector('.mini').href = CONFIG.social.instagram;
+  item.appendChild(cap);
+  $('#reels').appendChild(item);
+});
+
+/* social links */
+(() => {
+  const icon = d => `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
+  const SOCIAL = [
+    { label: 'Instagram', url: CONFIG.social.instagram,
+      svg: icon('<rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".6" fill="currentColor"/>') },
+    { label: 'Xiaohongshu 小红书', url: CONFIG.social.xiaohongshu,
+      svg: icon('<path d="M4 19.5V5a2 2 0 0 1 2-2h13v15H6a2 2 0 0 0-2 2 2 2 0 0 0 2 2h13"/><path d="M9 7h6M9 11h4"/>') },
+    { label: 'Facebook', url: CONFIG.social.facebook,
+      svg: icon('<path d="M15 3h-2.5A4.5 4.5 0 0 0 8 7.5V10H5.5v4H8v7h4v-7h3l1-4h-4V7.5a.5.5 0 0 1 .5-.5H15z"/>') }
+  ];
+  $$('[data-social]').forEach(box => SOCIAL.forEach(s => {
+    const a = document.createElement('a');
+    a.className = 'soc'; a.href = s.url; a.target = '_blank'; a.rel = 'noopener';
+    a.innerHTML = s.svg; a.append(s.label);
+    box.appendChild(a);
+  }));
+})();
 $('#year').textContent = new Date().getFullYear();
 
-/* ribbon + menu */
-$('#ribbonClose').addEventListener('click', () => $('#ribbon').remove());
+/* menu */
 const menuBtn = $('#menuBtn'), navLinks = $('#navLinks');
 menuBtn.addEventListener('click', () => { const o = navLinks.classList.toggle('open'); menuBtn.setAttribute('aria-expanded', o); });
 $$('a', navLinks).forEach(a => a.addEventListener('click', () => { navLinks.classList.remove('open'); menuBtn.setAttribute('aria-expanded', 'false'); }));
@@ -687,7 +946,7 @@ $('#qDate').min = new Date().toISOString().slice(0, 10);
 renderQuote();
 
 /* "Get quote" buttons on service cards jump to the builder with that service selected */
-$$('.svc .more').forEach(b => b.addEventListener('click', () => {
+$$('.svc .more, .hl .more').forEach(b => b.addEventListener('click', () => {
   const name = b.dataset.service;
   q.picks.clear();
   if (name === 'Coating') { q.picks.add(0); q.picks.add(1); }
