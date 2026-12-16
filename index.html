@@ -205,6 +205,29 @@ p{margin:0}
 .step h3{margin-top:12px;font-size:22px}
 .step p{margin-top:8px;color:var(--muted);font-size:15px}
 
+/* ============ GALLERY: "Behind the shine" ============ */
+.gal{margin-top:50px;display:flex;flex-wrap:wrap;gap:24px;align-items:stretch}
+.gal-clip{flex:0 0 auto;width:min(280px,100%);margin:0 auto}
+.gal-clip .rk-screen{aspect-ratio:9/16}
+.gal-clip figcaption{margin-top:12px;font-size:13px;color:var(--muted);text-align:center}
+.cg-wrap{flex:1 1 520px;min-width:0;position:relative;border-radius:22px;border:1px solid var(--line);
+  background:radial-gradient(ellipse 70% 60% at 50% 40%,rgba(26,95,224,.18),transparent 70%),linear-gradient(180deg,var(--panel-2),var(--panel))}
+.cg{position:relative;height:clamp(420px,52vw,560px);overflow:hidden;cursor:grab;touch-action:pan-y;
+  color:#F2F2F4;font:italic 800 28px var(--display);text-transform:uppercase;letter-spacing:.04em}
+.cg:active{cursor:grabbing}
+.cg canvas{display:block;width:100%;height:100%}
+/* fallback (no WebGL / reduced motion): a swipeable strip */
+.cg-list{list-style:none;margin:0;padding:24px;display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;height:100%;box-sizing:border-box;align-items:center}
+.cg-list li{flex:0 0 auto;width:min(260px,70vw);scroll-snap-align:center}
+.cg-list img{width:100%;aspect-ratio:7/9;object-fit:cover;border-radius:14px;border:1px solid var(--line-2)}
+.cg-list span{display:block;margin-top:10px;font:italic 800 15px var(--display);letter-spacing:.08em;text-align:center}
+.cg.webgl .cg-list{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip:rect(0,0,0,0)}
+.cg-ctrl{position:absolute;left:0;right:0;bottom:16px;display:flex;justify-content:center;align-items:center;gap:12px;pointer-events:none}
+.cg-ctrl button{pointer-events:auto;width:46px;height:46px;border-radius:50%;border:1px solid var(--line-2);background:rgba(0,0,0,.55);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:background .2s,border-color .2s}
+.cg-ctrl button:hover{background:var(--blue);border-color:var(--blue-hot)}
+.cg-ctrl small{font-size:12px;color:var(--muted)}
+.cg:not(.webgl) + .cg-ctrl{display:none}
+
 /* ============ QUOTE BUILDER ============ */
 .quote{display:flex;flex-wrap:wrap;gap:24px;margin-top:52px}
 .q-panel{flex:999 1 560px;min-width:0;padding:30px;border-radius:22px;background:var(--panel);border:1px solid var(--line)}
@@ -249,9 +272,9 @@ p{margin:0}
 .rack::before{content:"";position:absolute;left:0;right:0;top:0;height:12px;border-radius:6px;
   background:radial-gradient(circle,#0B0D12 0 2.5px,transparent 3px) 0 50%/90px 12px repeat-x,linear-gradient(180deg,#F4F5F8,#9DA2AD 45%,#4A4E58 55%,#C9CCD3);
   box-shadow:0 10px 30px -10px rgba(59,140,255,.6),inset 0 -1px 0 rgba(0,0,0,.4)}
-.rack-row{display:flex;gap:28px;justify-content:center;overflow-x:auto;scroll-snap-type:x mandatory;padding:34px 4px 18px;scrollbar-width:thin;scrollbar-color:var(--blue) transparent}
-.rk{flex:0 0 auto;width:min(260px,68vw);scroll-snap-align:center;position:relative;align-self:flex-start}
-.rk.wide{width:min(480px,86vw)}
+.rack-row{display:flex;gap:22px;justify-content:safe center;overflow-x:auto;scroll-snap-type:x mandatory;padding:34px 4px 18px;scrollbar-width:thin;scrollbar-color:var(--blue) transparent}
+.rk{flex:0 0 auto;width:min(210px,64vw);scroll-snap-align:center;position:relative;align-self:flex-start}
+.rk.wide{width:min(400px,86vw)}
 /* hanging straps */
 .rk::before,.rk::after{content:"";position:absolute;top:-34px;width:3px;height:34px;background:linear-gradient(180deg,#C9CCD3,#5B606B)}
 .rk::before{left:22%}.rk::after{right:22%}
@@ -267,9 +290,9 @@ p{margin:0}
 .rk-sound:hover,.rk-sound[aria-pressed="true"]{background:var(--blue);border-color:var(--blue-hot)}
 .rk-sound .on{display:none}.rk-sound[aria-pressed="true"] .on{display:block}.rk-sound[aria-pressed="true"] .off{display:none}
 .rk-screen::after{content:"";position:absolute;inset:0;pointer-events:none;box-shadow:inset 0 0 0 1px rgba(255,255,255,.08),inset 0 -60px 60px -40px rgba(0,0,0,.6)}
-.rk-cap{margin-top:14px;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.rk-cap{margin-top:14px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px}
 .rk-cap b{font:italic 900 30px/1 var(--display);color:transparent;-webkit-text-stroke:1.2px rgba(255,255,255,.45)}
-.rk-cap span{display:block;font-size:13px;color:var(--muted)}
+.rk-cap span{display:block;font-size:13px;color:var(--muted);white-space:nowrap}
 .rk-cap .num{display:flex;align-items:center;gap:10px}
 .mini{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 12px;border-radius:999px;border:1px solid var(--line-2);background:var(--grey);color:var(--chrome);font-size:12px;font-weight:600;text-decoration:none;white-space:nowrap;transition:border-color .2s,color .2s}
 .mini:hover{border-color:var(--blue-hot);color:#fff}
@@ -353,6 +376,7 @@ footer .social .soc{min-height:44px;padding:0 12px}
       <a href="#services">Services</a>
       <a href="#coating">Coating</a>
       <a href="#process">Process</a>
+      <a href="#gallery">Gallery</a>
       <a href="#reviews">Reviews</a>
       <a href="#location">Location</a>
     </nav>
@@ -585,6 +609,33 @@ footer .social .soc{min-height:44px;padding:0 12px}
   </div>
 </section>
 
+<!-- ================= GALLERY ================= -->
+<section class="section" id="gallery" style="padding-top:40px">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="kicker">Behind the shine</span>
+      <h2 class="h2">Stripped down. <span class="chrome">Done right.</span></h2>
+      <p class="lead">Seats out, panels off, floors treated: what a real deep clean and restoration looks like inside our workshop.</p>
+    </div>
+    <div class="gal">
+      <figure class="gal-clip reveal" style="margin-left:auto;margin-right:auto">
+        <div class="rk-frame"><div class="rk-screen" id="processClip"></div></div>
+        <figcaption>Floor treatment, on the job</figcaption>
+      </figure>
+      <div class="cg-wrap reveal">
+        <div class="cg" id="cg" aria-roledescription="carousel" aria-label="Detailing process photos">
+          <ul class="cg-list" id="cgList"></ul>
+        </div>
+        <div class="cg-ctrl">
+          <button type="button" id="cgPrev" aria-label="Previous photo"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg></button>
+          <small>Drag or use arrows</small>
+          <button type="button" id="cgNext" aria-label="Next photo"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- ================= QUOTE BUILDER ================= -->
 <section class="section" id="quote" style="padding-top:40px">
   <div class="wrap">
@@ -769,7 +820,8 @@ const CONFIG = {
   reels: [
     { src: 'videos/reel-03-magnus-plus-ep2.mp4', poster: 'videos/reel-03-magnus-plus-ep2.jpg', label: 'Magnus Plus · Ep. 2' },
     { src: 'videos/reel-01-art-of-automotive.mp4', poster: 'videos/reel-01-art-of-automotive.jpg', label: 'The art of automotive', landscape: true },
-    { src: 'videos/reel-02-crown.mp4', poster: 'videos/reel-02-crown.jpg', label: 'Toyota Crown' }
+    { src: 'videos/reel-02-crown.mp4', poster: 'videos/reel-02-crown.jpg', label: 'Toyota Crown' },
+    { src: 'videos/reel-04-car-showcase.mp4', poster: 'videos/reel-04-car-showcase.jpg', label: 'Car showcase' }
   ]
 };
 const SIZES = ['Sedan / Hatchback', 'SUV / Crossover', 'MPV / 4x4 / Pickup'];
@@ -791,6 +843,37 @@ $('#gmaps').href = CONFIG.mapsUrl; $('#gReviews').href = CONFIG.mapsUrl; $('#waz
 /* Magnus Plus location */
 $('#gmapsPlus').href = CONFIG.plusMapsUrl;
 $('#wazePlus').href = CONFIG.plusWazeUrl;
+
+/* "Behind the shine" gallery photos (images/gallery). Text is the caption under each photo. */
+const GALLERY = [
+  { image: 'images/gallery/01-wheel-arch.webp', text: 'Wheel arch', alt: 'Wheel removed and wheel arch exposed for deep cleaning' },
+  { image: 'images/gallery/02-suspension-arch.webp', text: 'Suspension', alt: 'Brake disc and suspension inside a cleaned wheel arch' },
+  { image: 'images/gallery/03-engine-bay.webp', text: 'Engine bay', alt: 'Engine bay being cleaned' },
+  { image: 'images/gallery/04-cabin-stripped.webp', text: 'Cabin stripped', alt: 'Car cabin with seats and carpet removed down to bare floor' },
+  { image: 'images/gallery/05-panels-off.webp', text: 'Panels off', alt: 'Interior with door panels and trim removed' },
+  { image: 'images/gallery/06-seats-out.webp', text: 'Seats out', alt: 'Car seats removed and set outside the workshop' },
+  { image: 'images/gallery/07-seats-lined-up.webp', text: 'Every seat', alt: 'Row of removed car seats lined up outdoors' },
+  { image: 'images/gallery/08-floor-deep-clean.webp', text: 'Floor clean', alt: 'Technician cleaning the bare floor of a red car' },
+  { image: 'images/gallery/09-under-the-hood.webp', text: 'Under the hood', alt: 'Red car with bonnet open for engine bay cleaning' },
+  { image: 'images/gallery/10-hands-on.webp', text: 'Hands-on', alt: 'Technician working on the stripped interior of a red car' }
+];
+window.GALLERY_ITEMS = GALLERY;
+GALLERY.forEach(g => {
+  const li = document.createElement('li');
+  const img = document.createElement('img'); img.src = g.image; img.alt = g.alt; img.loading = 'lazy';
+  const t = document.createElement('span'); t.textContent = g.text;
+  li.append(img, t); $('#cgList').appendChild(li);
+});
+
+/* process clip next to the gallery */
+(() => {
+  const v = document.createElement('video');
+  Object.assign(v, { src: 'videos/process-floor-treatment.mp4', poster: 'videos/process-floor-treatment.jpg', muted: true, loop: true, playsInline: true, preload: 'none' });
+  v.setAttribute('playsinline', ''); v.setAttribute('aria-label', 'Technician treating a stripped car floor');
+  $('#processClip').appendChild(v);
+  if ('IntersectionObserver' in window && !reduce) new IntersectionObserver(([e]) => e.isIntersecting ? v.play().catch(() => {}) : v.pause(), { threshold: .4 }).observe(v);
+  else v.controls = true;
+})();
 
 /* "Watch us work" rack */
 CONFIG.reels.forEach((r, i) => {
@@ -962,6 +1045,180 @@ $$('.svc .more, .hl .more').forEach(b => b.addEventListener('click', () => {
   const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .12, rootMargin: '0px 0px -40px 0px' });
   items.forEach(i => io.observe(i));
 })();
+</script>
+<!-- Curved WebGL gallery ("Behind the shine"). Based on the CircularGallery component, rewritten without React.
+     If WebGL or the library can't load, or the visitor prefers reduced motion, the plain photo strip stays. -->
+<script type="module">
+const box = document.getElementById('cg');
+const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* WebGL can't read images when the page is opened straight from disk (file://), so it keeps the photo strip there */
+if (!reduceMotion && box && location.protocol !== 'file:') {
+  try {
+    const { Camera, Mesh, Plane, Program, Renderer, Texture, Transform } = await import('https://cdn.jsdelivr.net/npm/ogl@1.0.11/+esm');
+    await document.fonts.ready;
+    start({ Camera, Mesh, Plane, Program, Renderer, Texture, Transform });
+  } catch (err) { console.warn('Gallery: using plain photo strip', err); }
+}
+
+function start({ Camera, Mesh, Plane, Program, Renderer, Texture, Transform }) {
+  const items = window.GALLERY_ITEMS;
+  const lerp = (a, b, t) => a + (b - a) * t;
+  const cs = getComputedStyle(box);
+  const font = `${cs.fontStyle} ${cs.fontWeight} ${cs.fontSize} ${cs.fontFamily}`;
+  const BEND = 3, RADIUS = 0.035, SPEED = 2, EASE = 0.05;
+
+  const renderer = new Renderer({ alpha: true, antialias: true, dpr: Math.min(devicePixelRatio || 1, 2) });
+  const gl = renderer.gl;
+  gl.clearColor(0, 0, 0, 0);
+  box.appendChild(gl.canvas);
+  gl.canvas.setAttribute('aria-hidden', 'true');
+  box.classList.add('webgl');
+
+  const camera = new Camera(gl); camera.fov = 45; camera.position.z = 20;
+  const scene = new Transform();
+  const geometry = new Plane(gl, { heightSegments: 50, widthSegments: 100 });
+  let screen, viewport;
+
+  function textTexture(text) {
+    const c = document.createElement('canvas'), x = c.getContext('2d');
+    x.font = font;
+    const w = Math.ceil(x.measureText(text).width), h = Math.ceil(parseInt(cs.fontSize, 10) * 1.3);
+    c.width = w + 20; c.height = h + 20;
+    x.font = font; x.fillStyle = cs.color; x.textBaseline = 'middle'; x.textAlign = 'center';
+    x.fillText(text, c.width / 2, c.height / 2);
+    const t = new Texture(gl, { generateMipmaps: false }); t.image = c;
+    return { t, aspect: c.width / c.height };
+  }
+
+  class Media {
+    constructor(data, index, length) {
+      Object.assign(this, { index, length, extra: 0 });
+      const texture = new Texture(gl, { generateMipmaps: true });
+      this.program = new Program(gl, {
+        depthTest: false, depthWrite: false, transparent: true,
+        vertex: `precision highp float;
+          attribute vec3 position; attribute vec2 uv;
+          uniform mat4 modelViewMatrix; uniform mat4 projectionMatrix;
+          uniform float uTime; uniform float uSpeed; varying vec2 vUv;
+          void main(){ vUv = uv; vec3 p = position;
+            p.z = (sin(p.x * 4.0 + uTime) * 1.5 + cos(p.y * 2.0 + uTime) * 1.5) * (0.1 + uSpeed * 0.5);
+            gl_Position = projectionMatrix * modelViewMatrix * vec4(p, 1.0); }`,
+        /* image is cover-cropped; angled corners and a blue edge to match the site */
+        fragment: `precision highp float;
+          uniform vec2 uImageSizes; uniform vec2 uPlaneSizes; uniform sampler2D tMap; uniform float uRadius;
+          varying vec2 vUv;
+          float box(vec2 p, vec2 b, float r){ vec2 d = abs(p) - b; return length(max(d, vec2(0.0))) + min(max(d.x, d.y), 0.0) - r; }
+          void main(){
+            vec2 ratio = vec2(min((uPlaneSizes.x / uPlaneSizes.y) / (uImageSizes.x / uImageSizes.y), 1.0),
+                              min((uPlaneSizes.y / uPlaneSizes.x) / (uImageSizes.y / uImageSizes.x), 1.0));
+            vec2 uv = vec2(vUv.x * ratio.x + (1.0 - ratio.x) * 0.5, vUv.y * ratio.y + (1.0 - ratio.y) * 0.5);
+            vec4 color = texture2D(tMap, uv);
+            vec2 q = vUv - 0.5;
+            float d = box(q, vec2(0.5 - uRadius), uRadius);
+            float cut = (abs(q.x) + abs(q.y)) - 0.93;
+            if ((q.x < 0.0 && q.y > 0.0) || (q.x > 0.0 && q.y < 0.0)) d = max(d, cut);
+            float alpha = 1.0 - smoothstep(-0.002, 0.002, d);
+            float edge = smoothstep(-0.012, -0.004, d);
+            vec3 rim = mix(vec3(0.85, 0.87, 0.9), vec3(0.23, 0.55, 1.0), vUv.y);
+            gl_FragColor = vec4(mix(color.rgb, rim, edge), alpha);
+          }`,
+        uniforms: {
+          tMap: { value: texture }, uPlaneSizes: { value: [0, 0] }, uImageSizes: { value: [1, 1] },
+          uSpeed: { value: 0 }, uTime: { value: 100 * Math.random() }, uRadius: { value: RADIUS }
+        }
+      });
+      const img = new Image();
+      img.onload = () => { texture.image = img; this.program.uniforms.uImageSizes.value = [img.naturalWidth, img.naturalHeight]; };
+      img.src = data.image;
+      this.plane = new Mesh(gl, { geometry, program: this.program });
+      this.plane.setParent(scene);
+
+      const { t, aspect } = textTexture(data.text.toUpperCase());
+      const tp = new Program(gl, {
+        transparent: true,
+        vertex: `attribute vec3 position; attribute vec2 uv; uniform mat4 modelViewMatrix; uniform mat4 projectionMatrix; varying vec2 vUv;
+          void main(){ vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0); }`,
+        fragment: `precision highp float; uniform sampler2D tMap; varying vec2 vUv;
+          void main(){ vec4 c = texture2D(tMap, vUv); if (c.a < 0.1) discard; gl_FragColor = c; }`,
+        uniforms: { tMap: { value: t } }
+      });
+      this.title = new Mesh(gl, { geometry: new Plane(gl), program: tp });
+      this.titleAspect = aspect;
+      this.title.setParent(this.plane);
+      this.resize();
+    }
+    resize() {
+      const scale = screen.height / 1500;
+      this.plane.scale.y = (viewport.height * (900 * scale)) / screen.height;
+      this.plane.scale.x = (viewport.width * (700 * scale)) / screen.width;
+      this.program.uniforms.uPlaneSizes.value = [this.plane.scale.x, this.plane.scale.y];
+      const th = 0.13, tw = th * this.titleAspect * this.plane.scale.y / this.plane.scale.x;
+      this.title.scale.set(tw, th, 1);
+      this.title.position.y = -0.5 - th * 0.5 - 0.04;
+      this.width = this.plane.scale.x + 2;
+      this.widthTotal = this.width * this.length;
+      this.x = this.width * this.index;
+    }
+    update(scroll, direction) {
+      const x = this.plane.position.x = this.x - scroll.current - this.extra;
+      const H = viewport.width / 2, B = Math.abs(BEND);
+      const R = (H * H + B * B) / (2 * B), ex = Math.min(Math.abs(x), H);
+      const arc = R - Math.sqrt(R * R - ex * ex);
+      this.plane.position.y = -arc;
+      this.plane.rotation.z = -Math.sign(x) * Math.asin(ex / R);
+      this.program.uniforms.uTime.value += 0.04;
+      this.program.uniforms.uSpeed.value = scroll.current - scroll.last;
+      const off = this.plane.scale.x / 2, vOff = viewport.width / 2;
+      if (direction === 'right' && x + off < -vOff) this.extra -= this.widthTotal;
+      if (direction === 'left' && x - off > vOff) this.extra += this.widthTotal;
+    }
+  }
+
+  function measure() {
+    screen = { width: box.clientWidth, height: box.clientHeight };
+    renderer.setSize(screen.width, screen.height);
+    camera.perspective({ aspect: screen.width / screen.height });
+    const h = 2 * Math.tan((camera.fov * Math.PI) / 360) * camera.position.z;
+    viewport = { width: h * camera.aspect, height: h };
+  }
+  measure();
+  scene.position.y = viewport.height * 0.06; /* lift photos so captions clear the arrows */
+
+  const list = [...items, ...items]; /* doubled for a seamless loop */
+  const medias = list.map((d, i) => new Media(d, i, list.length));
+
+  const scroll = { current: 0, target: 0, last: 0, position: 0 };
+  let down = false, startX = 0, idle = 0, visible = true, raf = 0;
+
+  const snap = () => { const w = medias[0].width, n = Math.round(Math.abs(scroll.target) / w) * w; scroll.target = scroll.target < 0 ? -n : n; };
+  const step = dir => { scroll.target += dir * medias[0].width; snap(); idle = 0; };
+
+  function update() {
+    /* gentle drift when nobody is interacting */
+    if (!down && ++idle > 240) scroll.target += 0.012;
+    scroll.current = lerp(scroll.current, scroll.target, EASE);
+    const direction = scroll.current > scroll.last ? 'right' : 'left';
+    medias.forEach(m => m.update(scroll, direction));
+    renderer.render({ scene, camera });
+    scroll.last = scroll.current;
+    raf = visible ? requestAnimationFrame(update) : 0;
+  }
+
+  const px = e => (e.touches ? e.touches[0].clientX : e.clientX);
+  box.addEventListener('pointerdown', e => { down = true; idle = 0; scroll.position = scroll.current; startX = e.clientX; box.setPointerCapture(e.pointerId); });
+  box.addEventListener('pointermove', e => { if (down) scroll.target = scroll.position + (startX - e.clientX) * SPEED * 0.025; });
+  const up = () => { if (down) { down = false; snap(); } };
+  box.addEventListener('pointerup', up); box.addEventListener('pointercancel', up);
+  /* only sideways wheel/trackpad moves the gallery, so normal page scrolling is never hijacked */
+  box.addEventListener('wheel', e => { if (Math.abs(e.deltaX) > Math.abs(e.deltaY)) { e.preventDefault(); scroll.target += e.deltaX * 0.01; idle = 0; clearTimeout(box._t); box._t = setTimeout(snap, 200); } }, { passive: false });
+  document.getElementById('cgPrev').addEventListener('click', () => step(-1));
+  document.getElementById('cgNext').addEventListener('click', () => step(1));
+
+  addEventListener('resize', () => { measure(); scene.position.y = viewport.height * 0.06; medias.forEach(m => m.resize()); });
+  new IntersectionObserver(([e]) => { visible = e.isIntersecting; if (visible && !raf) raf = requestAnimationFrame(update); }).observe(box);
+  raf = requestAnimationFrame(update);
+}
 </script>
 </body>
 </html>
